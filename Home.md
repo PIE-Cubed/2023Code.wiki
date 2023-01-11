@@ -26,6 +26,9 @@ This page will serve as a collection of resources for programming a robot.
 <a href="https://store.ctr-electronics.com/software/">CTRE Phoenix Framework </a>
 </p>
 <p>
+<a href="https://github.com/REVrobotics/REV-Software-Binaries/releases/download/rhc-1.5.0/REV-Hardware-Client-Setup-1.5.0.exe">Rev Hardware Client</a>
+</p>
+<p>
 <a href="https://github.com/PIE-Cubed/2023-Jetson-Code/wiki">Click here for Jetson Nano wiki</a>
 </p>
 
