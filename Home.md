@@ -19,4 +19,6 @@ This page will serve as a collection of resources for programming a robot.
 
 [Programming radio](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/radio-programming.html)
 
+[CTRE Phoenix Framework ](https://store.ctr-electronics.com/software/)
+
 [Click here for Jetson Nano wiki](https://github.com/PIE-Cubed/2023-Jetson-Code/wiki)
