@@ -31,6 +31,16 @@ This page will serve as a collection of resources for programming a robot.
 
 </br>
 
+<h2> Git </h2>
+<p>
+<a href="https://git-scm.com/download/win">Git Bash Install</a>
+</p>
+<p>
+<a href="https://tortoisegit.org/download/">Tortoise Git Install</a>. Install AFTER Git Bash.
+</p>
+
+</br>
+
 <h2> Vendor Libraries: </h2>
 <p>
 <a href="https://docs.revrobotics.com/sparkmax/software-resources/spark-max-api-information#c++-and-java">Rev libs instructions</a>, or use <a href="https://software-metadata.revrobotics.com/REVLib-2023.json">this link</a> in VS Code under "Manage Vendor Libraries"
