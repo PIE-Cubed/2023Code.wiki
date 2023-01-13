@@ -9,7 +9,7 @@ This page will serve as a collection of resources for programming a robot.
 
 </br>
 
-<h3> Main Downloads </h3>
+<h2> Main Downloads </h2>
 <p>
 <a href="https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html">Wpilib software</a>
 </p>
