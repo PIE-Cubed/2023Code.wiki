@@ -28,9 +28,6 @@ This page will serve as a collection of resources for programming a robot.
 <p>
 <a href="https://github.com/REVrobotics/REV-Software-Binaries/releases/download/rhc-1.5.0/REV-Hardware-Client-Setup-1.5.0.exe">Rev Hardware Client</a>
 </p>
-<p>
-<a href="https://github.com/PIE-Cubed/2023-Jetson-Code/wiki">Click here for Jetson Nano wiki</a>
-</p>
 
 </br>
 
@@ -53,4 +50,9 @@ This page will serve as a collection of resources for programming a robot.
 </p>
 <p>
 <a href="https://docs.photonvision.org/en/latest/docs/programming/photonlib/adding-vendordep.html">PhotonVision lib instructions</a>, or use <a href="https://maven.photonvision.org/repository/internal/org/photonvision/PhotonLib-json/1.0/PhotonLib-json-1.0.json">this link</a> in VS Code under "Manage Vendor Libraries"
+</p>
+
+<h2> Jettson Nano </h2>
+<p>
+<a href="https://github.com/PIE-Cubed/2023-Jetson-Code/wiki">Click here for Jetson Nano wiki</a>
 </p>
